@@ -44,7 +44,7 @@ function RevealSection({ children, className = '', delay = 0 }) {
 const INITIAL_PRODUCTS = [
   {
     id: 'prod-lingerie-1',
-    name: 'Nocturne Chantilly Lace Bralette & Thong Set',
+    name: 'Nocturne Black Silk Set',
     category: 'Luxury Lingerie',
     price: 94.00,
     description: 'Delicate French-inspired floral Chantilly lace wireless bralette paired with high-cut matching briefs and rose-gold hardware adjusters.',
@@ -54,12 +54,12 @@ const INITIAL_PRODUCTS = [
       { name: 'Bordeaux Rouge', hex: '#881337' },
       { name: 'Ivory Pearl', hex: '#f5f5f4' }
     ],
-    image: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1770610325567-fe87751f3fd3?q=80&w=1051&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     featured: true
   },
   {
     id: 'prod-lingerie-2',
-    name: 'Siren Sheer Mesh & Silk Bodysuit',
+    name: 'Pearl Sheer Mesh & Silk Set',
     category: 'Luxury Lingerie',
     price: 118.00,
     description: 'Sculpting Italian tulle bodysuit framed with 22-momme mulberry silk satin piping, open-back clasp, and adjustable satin straps.',
@@ -68,7 +68,7 @@ const INITIAL_PRODUCTS = [
       { name: 'Obsidian', hex: '#18181b' },
       { name: 'Crimson Velvet', hex: '#991b1b' }
     ],
-    image: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1561382706-ed59303dceda?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     featured: true
   },
   {
@@ -76,13 +76,13 @@ const INITIAL_PRODUCTS = [
     name: 'Velour Strappy Harness & Garter Ensemble',
     category: 'Luxury Lingerie',
     price: 105.00,
-    description: 'Architectural elastic satin harness bra and matching suspender garter belt engineered for effortless layering or intimate evenings.',
+    description: 'Elastic satin harness bra and matching suspender garter belt engineered for effortless layering or intimate evenings.',
     sizes: ['S/M', 'M/L', 'L/XL'],
     colors: [
       { name: 'Noir Gold', hex: '#1c1917' },
       { name: 'Plum Dusk', hex: '#581c87' }
     ],
-    image: 'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1579068310805-338fa88c42ff?q=80&w=1474&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     featured: true
   },
   {
@@ -97,12 +97,12 @@ const INITIAL_PRODUCTS = [
       { name: 'Bordeaux', hex: '#7f1d1d' },
       { name: 'Champagne', hex: '#d6c7b2' }
     ],
-    image: 'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1705532301641-f0d542cd6c99?q=80&w=1493&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     featured: true
   },
   {
     id: 'prod-2',
-    name: 'Nocturne Mulberry Silk Restraint Ribbon',
+    name: 'Nocturne Mulberry Silk Restraint Set',
     category: 'Sensory Play',
     price: 64.00,
     description: '22-momme 100% pure mulberry silk sash designed for gentle sensory exploration, blindfolding, or soft wrist binding without friction.',
@@ -111,12 +111,12 @@ const INITIAL_PRODUCTS = [
       { name: 'Midnight Ink', hex: '#09090b' },
       { name: 'Crimson', hex: '#991b1b' }
     ],
-    image: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1732681172559-2039231f8178?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     featured: false
   },
   {
     id: 'prod-3',
-    name: 'Botanica Warm Massage Candle',
+    name: 'Black Erotic Massage Handcuffs',
     category: 'Elixirs & Oils',
     price: 46.00,
     description: 'Hand-poured organic shea butter, jojoba, and ylang-ylang wax that melts into a warm, skin-nourishing aromatic massage oil.',
@@ -125,7 +125,7 @@ const INITIAL_PRODUCTS = [
       { name: 'Smoked Amber', hex: '#78350f' },
       { name: 'Alabaster', hex: '#e7e5e4' }
     ],
-    image: 'https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=900&q=80',
+    image: 'https://images.unsplash.com/photo-1579068310805-338fa88c42ff?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     featured: false
   }
 ];
@@ -189,7 +189,7 @@ const INITIAL_CMS = {
     products: {
       title: 'The Boutique & Lingerie Salon',
       subtitle: 'Sculptural lingerie, medical-grade silicone objects, and organic botanicals crafted for unhurried sensuality.',
-      bannerImage: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1600&q=80'
+      bannerImage: 'https://images.unsplash.com/photo-1579071072955-6304ab5da48b?q=80&w=1474&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'
     },
     about: {
       title: 'Pleasure as a Ritual of Self-Care',
@@ -690,7 +690,7 @@ export default function App() {
       description: '',
       sizesText: 'XS, S, M, L',
       colorsText: 'Midnight Noir:#09090b, Bordeaux Rouge:#881337',
-      image: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80'
+      image: 'https://images.unsplash.com/photo-1770610325567-fe87751f3fd3?q=80&w=1051&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'
     });
   };
 
