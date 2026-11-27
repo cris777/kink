@@ -183,7 +183,7 @@ const INITIAL_CMS = {
       title: 'Artful Intimacy & Couture Lingerie.',
       subtitle: 'Curated French lace lingerie, body-safe luxury objects, and botanical elixirs delivered in unmarked discreet packaging.',
       ctaText: 'Explore the Collection',
-      bannerImage: 'https://images.unsplash.com/photo-1518489913881-199b7c7a081d?q=80&w=1474&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+      bannerImage: 'https://images.unsplash.com/photo-1581794236300-acd130bf0035?q=80&w=1474&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
       announcement: 'COMPLIMENTARY UNMARKED EXPRESS DELIVERY ON ORDERS OVER $95'
     },
     products: {
@@ -195,7 +195,7 @@ const INITIAL_CMS = {
       title: 'Pleasure as a Ritual of Self-Care',
       subtitle: 'Founded to replace clinical stigmas with couture design, body-safe transparency, and unhurried sensuality.',
       body: 'At KINK, every garment and object in our catalog is curated by intimacy educators and lingerie ateliers. We partner exclusively with makers using French Chantilly lace, 22-momme mulberry silk, phthalate-free medical silicone, and dermatologist-tested botanical formulations. Every parcel ships in plain matte-black packaging with zero external branding.',
-      bannerImage: 'https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1600&q=80'
+      bannerImage: 'https://images.unsplash.com/photo-1602787197224-480c8fd77254?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'
     },
     contact: {
       title: 'Private Concierge & Fitting Support',
@@ -203,17 +203,17 @@ const INITIAL_CMS = {
       email: 'concierge@kinkboutique.com',
       phone: '+507 6000-8899',
       address: 'Casco Antiguo & Obarrio Private Showroom (By Appointment)',
-      bannerImage: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1600&q=80'
+      bannerImage: 'https://images.unsplash.com/flagged/photo-1578985355557-d6c2342fed0c?q=80&w=1474&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'
     },
     account: {
-      title: 'Member Sanctuary & Profile',
+      title: 'Member & Profile',
       subtitle: 'Manage your private credentials, saved courier drop-off map location, and membership access tier.',
       bannerImage: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=80'
     },
     transactions: {
       title: 'Orders, Invoices & Discreet Receipts',
       subtitle: 'Inspect itemized neutral-descriptor invoices and track live courier dispatch status.',
-      bannerImage: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=1600&q=80'
+      bannerImage: 'https://images.unsplash.com/photo-1518489913881-199b7c7a081d?q=80&w=1474&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'
     }
   }
 };
