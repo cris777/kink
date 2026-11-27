@@ -183,7 +183,7 @@ const INITIAL_CMS = {
       title: 'Artful Intimacy & Couture Lingerie.',
       subtitle: 'Curated French lace lingerie, body-safe luxury objects, and botanical elixirs delivered in unmarked discreet packaging.',
       ctaText: 'Explore the Collection',
-      bannerImage: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1600&q=80',
+      bannerImage: 'https://images.unsplash.com/photo-1518489913881-199b7c7a081d?q=80&w=1474&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
       announcement: 'COMPLIMENTARY UNMARKED EXPRESS DELIVERY ON ORDERS OVER $95'
     },
     products: {
